@@ -8,10 +8,10 @@ androidxLifecycle = "2.11.1"
 androidxNavigation3 = "1.2.2"
 androidxWork = "2.12.0"
 androidxTestExt = "1.3.0"
-hilt = "2.60.1"
+hilt = "2.61"
 kotlin = "2.5.0"
 kotlinxSerialization = "1.13.0"
-ksp = "2.3.14"
+ksp = "2.3.16"
 
 [libraries]
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
